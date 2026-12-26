@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ma galerie de photos accessible</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body onload="ajouterTabindex()">
+  <header>
+    <h1>Ma galerie de paysages</h1>
+    <p>Survolez une image avec la souris ou utilisez la touche Tab.</p>
+  </header>
+  <main>
+    <div id="image">Choisissez une image ci-dessous pour l’agrandir.</div>
+    <div class="galerie">
+      <figure onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+        <img src="images/image1.svg" alt="Soleil levant sur des collines vertes">
+      </figure>
+      <figure onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+        <img src="images/image2.svg" alt="Montagne au sommet enneigé sous un ciel bleu">
+      </figure>
+      <figure onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+        <img src="images/image3.svg" alt="Voilier blanc sur une mer bleue">
+      </figure>
+      <figure onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+        <img src="images/image4.svg" alt="Dunes de sable sous un soleil orange">
+      </figure>
+      <figure onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+        <img src="images/image5.svg" alt="Sapin vert dans un champ de neige">
+      </figure>
+      <figure onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+        <img src="images/image6.svg" alt="Lune et étoiles dans un ciel de nuit">
+      </figure>
+    </div>
+  </main>
+</body>
+</html>
